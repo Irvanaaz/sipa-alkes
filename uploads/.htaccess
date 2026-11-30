@@ -1,0 +1,5 @@
+# Folder upload: matikan eksekusi script, hanya izinkan gambar
+<FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
